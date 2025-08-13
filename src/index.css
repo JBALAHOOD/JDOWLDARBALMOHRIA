@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary-emerald: #10b981;
+    --primary-sky: #0ea5e9;
+    --primary-amber: #f59e0b;
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+  }
+
+  body {
+    font-family: 'Inter', 'Amiri', 'Noto Sans Ethiopic', sans-serif;
+    direction: rtl;
+  }
+
+  .amharic-text {
+    font-family: 'Noto Sans Ethiopic', sans-serif;
+    direction: ltr;
+  }
+
+  .arabic-text {
+    font-family: 'Amiri', serif;
+    direction: rtl;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-emerald-500 to-sky-500 text-white px-6 py-3 rounded-lg font-medium hover:from-emerald-600 hover:to-sky-600 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+
+  .card-gradient {
+    @apply bg-gradient-to-br from-white to-gray-50 border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-200;
+  }
+
+  .hero-gradient {
+    @apply bg-gradient-to-br from-emerald-50 via-sky-50 to-amber-50;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-emerald-600 to-sky-600 bg-clip-text text-transparent;
+  }
+}
